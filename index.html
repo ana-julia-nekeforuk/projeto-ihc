@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Centrado no Usuário (UCD)</title>
+
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f8;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header{
+            background: #0066cc;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        main{
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section{
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color: #0066cc;
+        }
+
+        .etapas{
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+            gap: 15px;
+        }
+
+        .card{
+            background: #eef5ff;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 5px solid #0066cc;
+        }
+
+        footer{
+            background: #003366;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        a{
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+        a:hover{
+            text-decoration: underline;
+        }
+
+        ul li{
+            margin-bottom: 8px;
+        }
+        /* ==========================
+   Comparação de Metodologias
+   ========================== */
+
+.intro-guia {
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto 30px auto;
+}
+
+.metodologia-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.metodo-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.metodo-card:hover {
+    transform: translateY(-5px);
+}
+
+.metodo-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: #4a90e2;
+}
+
+.metodo-card h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.tag {
+    display: inline-block;
+    background: #eef4fb;
+    color: #2c5f9e;
+    font-size: 0.85rem;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.metodo-card p {
+    margin-top: 0;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.exemplo {
+    margin-top: 15px;
+    padding: 12px;
+    background: #f8f9fb;
+    border-left: 4px solid #4a90e2;
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+.exemplo strong {
+    color: #2c5f9e;
+}
+
+@media (max-width: 768px) {
+    .metodologia-grid {
+        grid-template-columns: 1fr;
+    }
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Design Centrado no Usuário (UCD)</h1>
+    <p>Uma abordagem focada nas necessidades, expectativas e experiências dos usuários.</p>
+</header>
+
+<main>
+
+    <section>
+        <h2>O que é Design Centrado no Usuário?</h2>
+
+        <p>
+            O Design Centrado no Usuário (User-Centered Design - UCD) é uma metodologia de desenvolvimento
+            que coloca o usuário no centro de todas as etapas do projeto. Seu principal objetivo é criar
+            produtos, sistemas e interfaces que sejam fáceis de usar, eficientes e satisfatórios para as
+            pessoas que irão utilizá-los.
+        </p>
+
+        <p>
+            Em vez de desenvolver soluções baseadas apenas em requisitos técnicos ou na visão da equipe,
+            o UCD busca compreender profundamente os usuários, suas necessidades, objetivos, limitações
+            e contexto de uso.
+        </p>
+    </section>
+
+    <section>
+        <h2>Princípios do UCD</h2>
+
+        <ul>
+            <li>Foco contínuo nos usuários e em suas necessidades.</li>
+            <li>Participação ativa dos usuários durante o desenvolvimento.</li>
+            <li>Avaliação constante das soluções propostas.</li>
+            <li>Processo iterativo de melhoria contínua.</li>
+            <li>Consideração da experiência completa do usuário.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Etapas do Design Centrado no Usuário</h2>
+
+        <div class="etapas">
+
+            <div class="card">
+                <h3>1. Compreender</h3>
+                <p>
+                    Identificar quem são os usuários, seus objetivos, necessidades,
+                    dificuldades e contexto de utilização.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>2. Especificar</h3>
+                <p>
+                    Definir requisitos baseados nas necessidades observadas durante
+                    a pesquisa com usuários.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>3. Projetar</h3>
+                <p>
+                    Criar soluções, protótipos e interfaces que atendam aos requisitos
+                    identificados.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>4. Avaliar</h3>
+                <p>
+                    Realizar testes de usabilidade e coletar feedback para verificar
+                    se a solução atende aos usuários.
+                </p>
+            </div>
+
+        </div>
+
+        <p>
+            Essas etapas são repetidas continuamente até que o produto alcance um nível
+            adequado de qualidade e satisfação dos usuários.
+        </p>
+    </section>
+
+    <section>
+        <h2>Vantagens do UCD</h2>
+
+        <ul>
+            <li>Melhora a experiência do usuário.</li>
+            <li>Reduz erros de usabilidade.</li>
+            <li>Aumenta a satisfação dos usuários.</li>
+            <li>Reduz custos de retrabalho.</li>
+            <li>Facilita a adoção do produto.</li>
+            <li>Contribui para soluções mais eficientes e acessíveis.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Exemplo Prático</h2>
+
+        <p>
+            Imagine o desenvolvimento de um aplicativo para agendamento de consultas médicas.
+        </p>
+
+        <p>
+            Utilizando UCD, a equipe realiza entrevistas com pacientes e descobre que muitos
+            usuários idosos possuem dificuldades para navegar em interfaces complexas.
+        </p>
+
+        <p>
+            Com base nessa informação, o aplicativo é desenvolvido utilizando:
+        </p>
+
+        <ul>
+            <li>Botões maiores;</li>
+            <li>Menus simplificados;</li>
+            <li>Textos mais legíveis;</li>
+            <li>Fluxo de agendamento com menos etapas.</li>
+        </ul>
+
+        <p>
+            Após testes com usuários reais, melhorias adicionais são implementadas até que
+            o sistema se torne fácil e intuitivo de usar.
+        </p>
+    </section>
+
+    <section>
+        <section>
+            <h2>Comparação com Outras Metodologias</h2>
+        
+            <p>
+                Cada metodologia contribui de uma forma diferente no processo de desenvolvimento.
+                A escolha depende do objetivo do projeto e do tipo de informação que se deseja obter dos usuários.
+            </p>
+        
+            <div class="metodologia-grid">
+        
+                <div class="metodo-card">
+
+                    <h3>Design Centrado no Usuário (UCD)</h3>
+        
+                    <div class="tag">Foco principal</div>
+                    <p>
+                        Criar soluções baseadas nas necessidades, limitações e expectativas dos usuários.
+                    </p>
+        
+                    <div class="tag">Quando usar?</div>
+                    <p>
+                        Quando o objetivo é desenvolver um produto fácil de usar, eficiente e acessível.
+                    </p>
+        
+                    <div class="exemplo">
+                        <strong>Exemplo:</strong> aplicativo bancário para idosos, com botões maiores,
+                        textos claros e navegação simples.
+                    </div>
+                </div>
+        
+                <div class="metodo-card">
+                    
+                    <h3>Design Participativo</h3>
+        
+                    <div class="tag">Foco principal</div>
+                    <p>
+                        Envolver os usuários diretamente na criação e nas decisões do projeto.
+                    </p>
+        
+                    <div class="tag">Quando usar?</div>
+                    <p>
+                        Quando os usuários conhecem bem o problema e podem contribuir com ideias e soluções.
+                    </p>
+        
+                    <div class="exemplo">
+                        <strong>Exemplo:</strong> sistema acadêmico criado com participação de professores,
+                        alunos e coordenadores.
+                    </div>
+                </div>
+        
+                <div class="metodo-card">
+                    
+                    <h3>Cenários e Storytelling</h3>
+        
+                    <div class="tag">Foco principal</div>
+                    <p>
+                        Representar situações reais de uso por meio de histórias e narrativas.
+                    </p>
+        
+                    <div class="tag">Quando usar?</div>
+                    <p>
+                        Quando é necessário imaginar como o usuário se comportaria em diferentes situações.
+                    </p>
+        
+                    <div class="exemplo">
+                        <strong>Exemplo:</strong> aplicativo para turistas, descrevendo a situação de uma
+                        pessoa perdida em uma cidade desconhecida.
+                    </div>
+                </div>
+        
+                <div class="metodo-card">
+                    
+                    <h3>Observação Etnográfica</h3>
+        
+                    <div class="tag">Foco principal</div>
+                    <p>
+                        Observar usuários em seu ambiente real para entender comportamentos e necessidades.
+                    </p>
+        
+                    <div class="tag">Quando usar?</div>
+                    <p>
+                        Quando o contexto influencia muito o uso do sistema ou quando entrevistas não são suficientes.
+                    </p>
+        
+                    <div class="exemplo">
+                        <strong>Exemplo:</strong> acompanhar enfermeiros em um hospital para entender como usam
+                        sistemas de prontuário durante a rotina.
+                    </div>
+                </div>
+        
+                <div class="metodo-card">
+                    
+                    <h3>Jornada do Usuário e Service Blueprint</h3>
+        
+                    <div class="tag">Foco principal</div>
+                    <p>
+                        Mapear toda a experiência do usuário e os processos envolvidos no serviço.
+                    </p>
+        
+                    <div class="tag">Quando usar?</div>
+                    <p>
+                        Quando o problema envolve várias etapas, canais de atendimento ou pontos de contato.
+                    </p>
+        
+                    <div class="exemplo">
+                        <strong>Exemplo:</strong> analisar a experiência de compra em um e-commerce,
+                        desde a escolha do produto até a entrega.
+                    </div>
+                </div>
+        
+            </div>
+        </section>
+    </section>
+
+    <section>
+        <h2>Materiais Complementares</h2>
+
+        <ul>
+            <li>
+                <a href="https://www.interaction-design.org/literature/topics/user-centered-design" target="_blank">
+                    Interaction Design Foundation – User Centered Design
+                </a>
+            </li>
+
+
+            <li>
+                Norma ISO 9241-210 – Ergonomia da interação humano-sistema.
+            </li>
+        </ul>
+    </section>
+
+</main>
+
+<footer>
+    <p><strong>Autoria:</strong> Ana Julia Nekeforuk</p>
+    <p>Disciplina de Interação Humano-Computador (IHC)</p>
+</footer>
+
+</body>
+</html>
